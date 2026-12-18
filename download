@@ -1,0 +1,24 @@
+# Dependências (instale com npm install)
+node_modules/
+
+# Credenciais e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Banco de dados e arquivos SQLite (gerados em execução)
+data/
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.db-shm
+*.db-wal
+
+# Logs e arquivos temporários
+*.log
+logs/
+npm-debug.log*
+.DS_Store
+Thumbs.db
